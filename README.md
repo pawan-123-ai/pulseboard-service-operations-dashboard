@@ -95,3 +95,15 @@ Import this repository in Vercel and set the project root to `frontend`. Add `VI
 ## Notes
 
 The dataset is a fixed snapshot. Operational insights are recalculated from each filtered selection, but they do not represent live monitoring. No credentials or API keys are required.
+
+
+## Live Project Links
+
+- **Live Dashboard:** https://pulseboard-service-operations-dashb.vercel.app/
+- **Backend API:** https://pulseboard-service-operations-dashboard.onrender.com
+- **API Documentation:** https://pulseboard-service-operations-dashboard.onrender.com/docs
+- **GitHub Repository:** https://github.com/pawan-123-ai/pulseboard-service-operations-dashboard
+
+## Project Status
+
+Successfully developed, tested, and deployed.
